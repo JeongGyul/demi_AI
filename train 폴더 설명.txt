@@ -1,0 +1,5 @@
+train2: 1차학습(n model, 12 epochs end)
+train3: 2차학습(n model, 80 epochs end)
+train4: ???
+train5: ???
+train6: 3차학습(s model, 80 epochs end)

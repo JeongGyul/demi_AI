@@ -1,0 +1,7 @@
+path: ./dataset
+train: images/train
+val: images/val
+names:
+  0: plastic
+  1: can
+  2: glass
